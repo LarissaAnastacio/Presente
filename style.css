@@ -86,7 +86,7 @@ h2 {
     border: 2px solid var(--primary);
 }
 
-/* RETROSPECTIVA / TIMELINE CENTRALIZADA */
+/* RETROSPECTIVA CENTRALIZADA */
 .timeline-section {
     padding: 4rem 1.5rem;
     max-width: 750px;
@@ -111,37 +111,32 @@ h2 {
     width: 100%;
     display: flex;
     justify-content: center;
-    opacity: 0;
-    transform: translateY(25px);
-    transition: all 0.6s ease-out;
-}
-
-.timeline-item.visible {
     opacity: 1;
-    transform: translateY(0);
+    transition: transform 0.3s ease;
 }
 
-.timeline-dot {
-    display: none;
+.timeline-item:hover {
+    transform: translateY(-4px);
 }
 
 .timeline-content {
     width: 100%;
-    max-width: 600px;
+    max-width: 580px;
     background: var(--card-bg);
-    padding: 1.8rem;
-    border-radius: 20px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+    padding: 2rem;
+    border-radius: 22px;
+    box-shadow: 0 12px 32px rgba(214, 90, 126, 0.08);
+    border: 1px solid var(--primary-light);
     text-align: center;
     display: flex;
     flex-direction: column;
     align-items: center;
 }
 
-/* FOTOS CENTRALIZADAS E SEM CORTAR ROSTOS */
+/* FOTOS CENTRALIZADAS E BEM ENQUADRADAS */
 .card-media img {
     width: 100%;
-    max-width: 500px;
+    max-width: 480px;
     height: auto;
     max-height: 520px;
     object-fit: contain;
@@ -152,11 +147,11 @@ h2 {
     display: block;
 }
 
-/* VÍDEO GRANDE, CENTRALIZADO E NO ENQUADRAMENTO VERTICAL */
+/* VÍDEO CENTRALIZADO E NO TAMANHO IDEAL */
 .video-card video {
     width: 100%;
-    max-width: 380px;
-    height: 640px;
+    max-width: 360px;
+    height: 620px;
     object-fit: contain;
     background-color: #000000;
     border-radius: 16px;
