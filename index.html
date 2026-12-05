@@ -9,78 +9,104 @@
 </head>
 <body>
 
-    <!-- DECORAÇÃO SUTIL DE FUNDO (TARTARUGAS E CACHORRINHOS EM CONTORNO) -->
+    <!-- DECORAÇÃO DE FUNDO: TARTARUGAS E CACHORRINHOS EM PÉ E TRANSLÚCIDOS -->
     <div class="bg-doodles" aria-hidden="true">
         <!-- Tartaruga 1 (Topo Esquerda) -->
-        <svg class="doodle d-1" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-            <ellipse cx="48" cy="54" rx="26" ry="32" transform="rotate(-35 48 54)"/>
-            <ellipse cx="48" cy="54" rx="18" ry="23" transform="rotate(-35 48 54)"/>
-            <path d="M40 44 L54 46 M36 56 L50 58 M46 38 L42 66 M56 46 L52 64"/>
-            <path d="M68 32 C76 22, 86 24, 82 34 C80 40, 74 42, 70 40"/>
-            <path d="M44 26 C32 14, 18 18, 24 28 C28 33, 35 34, 38 33"/>
-            <path d="M72 52 C84 58, 86 72, 76 70 C70 68, 67 62, 67 58"/>
-            <path d="M26 56 C14 54, 12 66, 22 68 C26 69, 30 66, 32 63"/>
-            <path d="M44 82 C42 92, 52 94, 54 84 C55 80, 53 77, 50 76"/>
+        <svg class="doodle d-1" viewBox="0 0 120 120">
+            <!-- Nadadeiras -->
+            <path d="M58 32 C56 12, 34 8, 22 14 C32 24, 44 26, 48 36 Z" fill="#A5C93D" stroke="#223555" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M84 56 C104 54, 112 72, 108 90 C96 82, 92 70, 82 66 Z" fill="#A5C93D" stroke="#223555" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M36 56 C22 50, 12 58, 10 66 C20 68, 28 65, 34 64 Z" fill="#A5C93D" stroke="#223555" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M62 84 C66 96, 58 106, 50 108 C48 98, 51 90, 54 84 Z" fill="#A5C93D" stroke="#223555" stroke-width="4" stroke-linejoin="round"/>
+            <!-- Cabeça -->
+            <path d="M74 36 C76 20, 92 16, 98 26 C104 36, 94 48, 82 46 Z" fill="#A5C93D" stroke="#223555" stroke-width="4" stroke-linejoin="round"/>
+            <circle cx="86" cy="27" r="2" fill="#223555"/>
+            <circle cx="93" cy="34" r="2" fill="#223555"/>
+            <!-- Casco -->
+            <ellipse cx="58" cy="62" rx="26" ry="31" transform="rotate(35 58 62)" fill="#E9752B" stroke="#223555" stroke-width="4.5"/>
+            <ellipse cx="58" cy="62" rx="18" ry="22" transform="rotate(35 58 62)" fill="none" stroke="#223555" stroke-width="3.5"/>
+            <path d="M52 46 L68 56 M46 58 L64 68 M62 46 L48 68 M70 56 L56 76" stroke="#223555" stroke-width="3" stroke-linecap="round"/>
         </svg>
 
         <!-- Cachorrinho 1 (Topo Direita) -->
-        <svg class="doodle d-2" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M32 22 L68 22 L72 44 C72 56, 62 62, 50 62 C38 62, 28 56, 28 44 Z"/>
-            <path d="M32 22 C18 22, 14 38, 18 52 C21 58, 27 56, 29 48"/>
-            <path d="M68 22 C82 22, 86 38, 82 52 C79 58, 73 56, 71 48"/>
-            <circle cx="40" cy="38" r="3" fill="currentColor"/>
-            <circle cx="60" cy="38" r="3" fill="currentColor"/>
-            <path d="M45 48 C45 45, 55 45, 55 48 C55 52, 50 55, 50 55 C50 55, 45 52, 45 48 Z"/>
-            <path d="M34 60 L30 88 L42 88 L44 68 M66 60 L70 88 L58 88 L56 68 M44 84 L56 84"/>
-            <path d="M30 76 C18 74, 12 62, 16 54 C18 62, 24 68, 31 70"/>
+        <svg class="doodle d-2" viewBox="0 0 120 120">
+            <!-- Rosto -->
+            <path d="M34 32 C34 18, 86 18, 86 32 L88 64 C88 84, 72 94, 60 94 C48 94, 32 84, 32 64 Z" fill="#DFBE9F"/>
+            <!-- Orelhas -->
+            <path d="M35 24 C22 18, 12 34, 16 54 C20 66, 30 64, 34 52 Z" fill="#B5713B"/>
+            <path d="M85 24 C98 18, 108 34, 104 54 C100 66, 90 64, 86 52 Z" fill="#B5713B"/>
+            <!-- Sobrancelhas e Olhos -->
+            <path d="M40 36 Q46 32 52 36" fill="none" stroke="#9AA8B6" stroke-width="4" stroke-linecap="round"/>
+            <path d="M68 36 Q74 32 80 36" fill="none" stroke="#9AA8B6" stroke-width="4" stroke-linecap="round"/>
+            <path d="M41 48 Q46 43 51 48" fill="none" stroke="#53626E" stroke-width="4" stroke-linecap="round"/>
+            <path d="M69 48 Q74 43 79 48" fill="none" stroke="#53626E" stroke-width="4" stroke-linecap="round"/>
+            <!-- Boca e Língua -->
+            <path d="M46 72 Q60 88 74 72 Z" fill="#53626E"/>
+            <path d="M50 76 L70 76 L70 98 C70 106, 50 106, 50 98 Z" fill="#DB78B2"/>
+            <line x1="60" y1="80" x2="60" y2="96" stroke="#C5629B" stroke-width="3" stroke-linecap="round"/>
+            <!-- Focinho e Nariz -->
+            <path d="M42 62 Q51 74 60 64 Q69 74 78 62" fill="none" stroke="#C59670" stroke-width="4" stroke-linecap="round"/>
+            <rect x="52" y="52" width="16" height="11" rx="5" fill="#53626E"/>
         </svg>
 
         <!-- Cachorrinho 2 (Meio Esquerda) -->
-        <svg class="doodle d-3" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M32 22 L68 22 L72 44 C72 56, 62 62, 50 62 C38 62, 28 56, 28 44 Z"/>
-            <path d="M32 22 C18 22, 14 38, 18 52 C21 58, 27 56, 29 48"/>
-            <path d="M68 22 C82 22, 86 38, 82 52 C79 58, 73 56, 71 48"/>
-            <circle cx="40" cy="38" r="3" fill="currentColor"/>
-            <circle cx="60" cy="38" r="3" fill="currentColor"/>
-            <path d="M45 48 C45 45, 55 45, 55 48 C55 52, 50 55, 50 55 C50 55, 45 52, 45 48 Z"/>
-            <path d="M34 60 L30 88 L42 88 L44 68 M66 60 L70 88 L58 88 L56 68 M44 84 L56 84"/>
-            <path d="M30 76 C18 74, 12 62, 16 54 C18 62, 24 68, 31 70"/>
+        <svg class="doodle d-3" viewBox="0 0 120 120">
+            <path d="M34 32 C34 18, 86 18, 86 32 L88 64 C88 84, 72 94, 60 94 C48 94, 32 84, 32 64 Z" fill="#DFBE9F"/>
+            <path d="M35 24 C22 18, 12 34, 16 54 C20 66, 30 64, 34 52 Z" fill="#B5713B"/>
+            <path d="M85 24 C98 18, 108 34, 104 54 C100 66, 90 64, 86 52 Z" fill="#B5713B"/>
+            <path d="M40 36 Q46 32 52 36" fill="none" stroke="#9AA8B6" stroke-width="4" stroke-linecap="round"/>
+            <path d="M68 36 Q74 32 80 36" fill="none" stroke="#9AA8B6" stroke-width="4" stroke-linecap="round"/>
+            <path d="M41 48 Q46 43 51 48" fill="none" stroke="#53626E" stroke-width="4" stroke-linecap="round"/>
+            <path d="M69 48 Q74 43 79 48" fill="none" stroke="#53626E" stroke-width="4" stroke-linecap="round"/>
+            <path d="M46 72 Q60 88 74 72 Z" fill="#53626E"/>
+            <path d="M50 76 L70 76 L70 98 C70 106, 50 106, 50 98 Z" fill="#DB78B2"/>
+            <line x1="60" y1="80" x2="60" y2="96" stroke="#C5629B" stroke-width="3" stroke-linecap="round"/>
+            <path d="M42 62 Q51 74 60 64 Q69 74 78 62" fill="none" stroke="#C59670" stroke-width="4" stroke-linecap="round"/>
+            <rect x="52" y="52" width="16" height="11" rx="5" fill="#53626E"/>
         </svg>
 
         <!-- Tartaruga 2 (Meio Direita) -->
-        <svg class="doodle d-4" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-            <ellipse cx="48" cy="54" rx="26" ry="32" transform="rotate(-35 48 54)"/>
-            <ellipse cx="48" cy="54" rx="18" ry="23" transform="rotate(-35 48 54)"/>
-            <path d="M40 44 L54 46 M36 56 L50 58 M46 38 L42 66 M56 46 L52 64"/>
-            <path d="M68 32 C76 22, 86 24, 82 34 C80 40, 74 42, 70 40"/>
-            <path d="M44 26 C32 14, 18 18, 24 28 C28 33, 35 34, 38 33"/>
-            <path d="M72 52 C84 58, 86 72, 76 70 C70 68, 67 62, 67 58"/>
-            <path d="M26 56 C14 54, 12 66, 22 68 C26 69, 30 66, 32 63"/>
-            <path d="M44 82 C42 92, 52 94, 54 84 C55 80, 53 77, 50 76"/>
+        <svg class="doodle d-4" viewBox="0 0 120 120">
+            <path d="M58 32 C56 12, 34 8, 22 14 C32 24, 44 26, 48 36 Z" fill="#A5C93D" stroke="#223555" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M84 56 C104 54, 112 72, 108 90 C96 82, 92 70, 82 66 Z" fill="#A5C93D" stroke="#223555" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M36 56 C22 50, 12 58, 10 66 C20 68, 28 65, 34 64 Z" fill="#A5C93D" stroke="#223555" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M62 84 C66 96, 58 106, 50 108 C48 98, 51 90, 54 84 Z" fill="#A5C93D" stroke="#223555" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M74 36 C76 20, 92 16, 98 26 C104 36, 94 48, 82 46 Z" fill="#A5C93D" stroke="#223555" stroke-width="4" stroke-linejoin="round"/>
+            <circle cx="86" cy="27" r="2" fill="#223555"/>
+            <circle cx="93" cy="34" r="2" fill="#223555"/>
+            <ellipse cx="58" cy="62" rx="26" ry="31" transform="rotate(35 58 62)" fill="#E9752B" stroke="#223555" stroke-width="4.5"/>
+            <ellipse cx="58" cy="62" rx="18" ry="22" transform="rotate(35 58 62)" fill="none" stroke="#223555" stroke-width="3.5"/>
+            <path d="M52 46 L68 56 M46 58 L64 68 M62 46 L48 68 M70 56 L56 76" stroke="#223555" stroke-width="3" stroke-linecap="round"/>
         </svg>
 
         <!-- Tartaruga 3 (Base Esquerda) -->
-        <svg class="doodle d-5" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-            <ellipse cx="48" cy="54" rx="26" ry="32" transform="rotate(-35 48 54)"/>
-            <ellipse cx="48" cy="54" rx="18" ry="23" transform="rotate(-35 48 54)"/>
-            <path d="M40 44 L54 46 M36 56 L50 58 M46 38 L42 66 M56 46 L52 64"/>
-            <path d="M68 32 C76 22, 86 24, 82 34 C80 40, 74 42, 70 40"/>
-            <path d="M44 26 C32 14, 18 18, 24 28 C28 33, 35 34, 38 33"/>
-            <path d="M72 52 C84 58, 86 72, 76 70 C70 68, 67 62, 67 58"/>
-            <path d="M26 56 C14 54, 12 66, 22 68 C26 69, 30 66, 32 63"/>
-            <path d="M44 82 C42 92, 52 94, 54 84 C55 80, 53 77, 50 76"/>
+        <svg class="doodle d-5" viewBox="0 0 120 120">
+            <path d="M58 32 C56 12, 34 8, 22 14 C32 24, 44 26, 48 36 Z" fill="#A5C93D" stroke="#223555" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M84 56 C104 54, 112 72, 108 90 C96 82, 92 70, 82 66 Z" fill="#A5C93D" stroke="#223555" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M36 56 C22 50, 12 58, 10 66 C20 68, 28 65, 34 64 Z" fill="#A5C93D" stroke="#223555" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M62 84 C66 96, 58 106, 50 108 C48 98, 51 90, 54 84 Z" fill="#A5C93D" stroke="#223555" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M74 36 C76 20, 92 16, 98 26 C104 36, 94 48, 82 46 Z" fill="#A5C93D" stroke="#223555" stroke-width="4" stroke-linejoin="round"/>
+            <circle cx="86" cy="27" r="2" fill="#223555"/>
+            <circle cx="93" cy="34" r="2" fill="#223555"/>
+            <ellipse cx="58" cy="62" rx="26" ry="31" transform="rotate(35 58 62)" fill="#E9752B" stroke="#223555" stroke-width="4.5"/>
+            <ellipse cx="58" cy="62" rx="18" ry="22" transform="rotate(35 58 62)" fill="none" stroke="#223555" stroke-width="3.5"/>
+            <path d="M52 46 L68 56 M46 58 L64 68 M62 46 L48 68 M70 56 L56 76" stroke="#223555" stroke-width="3" stroke-linecap="round"/>
         </svg>
 
         <!-- Cachorrinho 3 (Base Direita) -->
-        <svg class="doodle d-6" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M32 22 L68 22 L72 44 C72 56, 62 62, 50 62 C38 62, 28 56, 28 44 Z"/>
-            <path d="M32 22 C18 22, 14 38, 18 52 C21 58, 27 56, 29 48"/>
-            <path d="M68 22 C82 22, 86 38, 82 52 C79 58, 73 56, 71 48"/>
-            <circle cx="40" cy="38" r="3" fill="currentColor"/>
-            <circle cx="60" cy="38" r="3" fill="currentColor"/>
-            <path d="M45 48 C45 45, 55 45, 55 48 C55 52, 50 55, 50 55 C50 55, 45 52, 45 48 Z"/>
-            <path d="M34 60 L30 88 L42 88 L44 68 M66 60 L70 88 L58 88 L56 68 M44 84 L56 84"/>
-            <path d="M30 76 C18 74, 12 62, 16 54 C18 62, 24 68, 31 70"/>
+        <svg class="doodle d-6" viewBox="0 0 120 120">
+            <path d="M34 32 C34 18, 86 18, 86 32 L88 64 C88 84, 72 94, 60 94 C48 94, 32 84, 32 64 Z" fill="#DFBE9F"/>
+            <path d="M35 24 C22 18, 12 34, 16 54 C20 66, 30 64, 34 52 Z" fill="#B5713B"/>
+            <path d="M85 24 C98 18, 108 34, 104 54 C100 66, 90 64, 86 52 Z" fill="#B5713B"/>
+            <path d="M40 36 Q46 32 52 36" fill="none" stroke="#9AA8B6" stroke-width="4" stroke-linecap="round"/>
+            <path d="M68 36 Q74 32 80 36" fill="none" stroke="#9AA8B6" stroke-width="4" stroke-linecap="round"/>
+            <path d="M41 48 Q46 43 51 48" fill="none" stroke="#53626E" stroke-width="4" stroke-linecap="round"/>
+            <path d="M69 48 Q74 43 79 48" fill="none" stroke="#53626E" stroke-width="4" stroke-linecap="round"/>
+            <path d="M46 72 Q60 88 74 72 Z" fill="#53626E"/>
+            <path d="M50 76 L70 76 L70 98 C70 106, 50 106, 50 98 Z" fill="#DB78B2"/>
+            <line x1="60" y1="80" x2="60" y2="96" stroke="#C5629B" stroke-width="3" stroke-linecap="round"/>
+            <path d="M42 62 Q51 74 60 64 Q69 74 78 62" fill="none" stroke="#C59670" stroke-width="4" stroke-linecap="round"/>
+            <rect x="52" y="52" width="16" height="11" rx="5" fill="#53626E"/>
         </svg>
     </div>
 
@@ -122,7 +148,7 @@
             <!-- Vídeo abaixo das fotos -->
             <div class="timeline-item">
                 <div class="timeline-content card-media video-card">
-                    <span class="date-badge">Nossa História em Vídeo 🎬</span>
+                    <span class="date-badge badge-teal">Nossa História em Vídeo 🎬</span>
                     <video id="videoRetrospectiva" controls playsinline webkit-playsinline preload="auto" poster="img/risadas.jpeg">
                         <source src="img/Retrospectiva/Retrospectiva.mp4" type="video/mp4">
                         <source src="Retrospectiva.mp4" type="video/mp4">
@@ -140,15 +166,15 @@
     <section class="notes-section">
         <h2>Pequenos Lembretes 💭</h2>
         <div class="notes-grid">
-            <div class="note-card">
+            <div class="note-card note-peach">
                 <span class="note-icon">☀️</span>
                 <p>"Nos dias ruins, sua calma é o meu acalento; nos dias bons, sua risada é a minha alegria."</p>
             </div>
-            <div class="note-card">
+            <div class="note-card note-blue">
                 <span class="note-icon">⚓</span>
                 <p>"Você é terremoto de saudade e porto seguro de abraços."</p>
             </div>
-            <div class="note-card">
+            <div class="note-card note-rose">
                 <span class="note-icon">✨</span>
                 <p>"Que o seu brilho ilumine cada vez mais esse seu coração lindo para você voar ainda mais alto."</p>
             </div>
