@@ -12,23 +12,77 @@
     <header class="hero">
         <h1>Para meu mô, Leticia Moura!</h1>
         <p class="subtitle">Um dia especial para celebrar a pessoa incrível que você é.</p>
-        <a href="#mensagem" class="btn">Ler carta 💌</a>
+        <div class="hero-buttons">
+            <a href="#retrospectiva" class="btn">Nossa Retrospectiva ✨</a>
+            <a href="#mensagem" class="btn btn-outline">Ler carta 💌</a>
+        </div>
     </header>
 
-    <section class="gallery">
-        <h2>Nossos Momentos</h2>
-        <div class="gallery-grid">
-            <div class="photo-card">
-                <img src="img/primeiro_role.jpeg" alt="Nosso primeiro rolê juntas">
-                <p>Nosso primeiro rolê juntas 🤗</p>
+    <!-- NOVA SEÇÃO: RETROSPECTIVA (FOTOS, VÍDEOS E MARCOS) -->
+    <section id="retrospectiva" class="timeline-section">
+        <h2>Nossa Retrospectiva ✨</h2>
+        <p class="section-desc">Alguns dos capítulos mais bonitos que construímos juntas.</p>
+
+        <div class="timeline">
+            <!-- Item 1: Foto -->
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content card-media" onclick="openModal('img/primeiro_role.jpeg', 'image', 'Nosso primeiro rolê juntas 🤗')">
+                    <span class="date-badge">O Começo</span>
+                    <img src="img/primeiro_role.jpeg" alt="Nosso primeiro rolê juntas">
+                    <h3>Nosso primeiro rolê juntas 🤗</h3>
+                    <p>Onde tudo começou a fazer sentido e a conexão foi instantânea.</p>
+                </div>
             </div>
-            <div class="photo-card">
-                <img src="img/risadas.jpeg" alt="Risadas garantidas sempre">
-                <p>Risadas garantidas sempre 😂</p>
+
+            <!-- Item 2: Vídeo -->
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content card-media">
+                    <span class="date-badge">Memória em Vídeo</span>
+                    <!-- Substitua o src pelo caminho do seu vídeo na pasta video/ -->
+                    <video controls preload="metadata" poster="img/risadas.jpeg">
+                        <source src="video/momento_especial.mp4" type="video/mp4">
+                        Seu navegador não suporta vídeos.
+                    </video>
+                    <h3>Nossa energia juntas 🎥</h3>
+                    <p>Um registro da nossa sintonia que eu guardo com todo carinho.</p>
+                </div>
+            </div>
+
+            <!-- Item 3: Foto -->
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content card-media" onclick="openModal('img/risadas.jpeg', 'image', 'Risadas garantidas sempre 😂')">
+                    <span class="date-badge">Sempre Juntas</span>
+                    <img src="img/risadas.jpeg" alt="Risadas garantidas sempre">
+                    <h3>Risadas garantidas sempre 😂</h3>
+                    <p>Com você, até os dias mais simples viram as melhores lembranças.</p>
+                </div>
             </div>
         </div>
     </section>
 
+    <!-- NOVA SEÇÃO: MURAL DE MENSAGENS / BILHETES -->
+    <section class="notes-section">
+        <h2>Pequenos Lembretes 💭</h2>
+        <div class="notes-grid">
+            <div class="note-card">
+                <span class="note-icon">☀️</span>
+                <p>"Nos dias ruins, sua calma é o meu acalento; nos dias bons, sua risada é a minha alegria."</p>
+            </div>
+            <div class="note-card">
+                <span class="note-icon">⚓</span>
+                <p>"Você é terremoto de saudade e porto seguro de abraços."</p>
+            </div>
+            <div class="note-card">
+                <span class="note-icon">✨</span>
+                <p>"Que o seu brilho ilumine cada vez mais esse seu coração lindo para você voar ainda mais alto."</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CARTA PRINCIPAL (MANTIDA INTACTA) -->
     <section id="mensagem" class="message-section">
         <div class="message-box">
             <h2>Para meu mô</h2>
@@ -46,16 +100,28 @@
         </div>
     </section>
 
+    <!-- TRILHA SONORA -->
     <section class="spotify-section">
         <h2>A nossa trilha sonora 🎶</h2>
-        <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/7z3PblAN3dH1JMewiRydkZ?utm_source=generator&si=3d1603ee1b894d5f" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-        <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/6sbmdhq2c2VZ87U8bbwwwP?utm_source=generator&si=2f4fc48276644062" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-        <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/4nTjkWK590oBDcnIxTr1mI?utm_source=generator&theme=0&si=36dc8a0329c24f57" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <div class="spotify-grid">
+            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/7z3PblAN3dH1JMewiRydkZ?utm_source=generator&si=3d1603ee1b894d5f" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/6sbmdhq2c2VZ87U8bbwwwP?utm_source=generator&si=2f4fc48276644062" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/4nTjkWK590oBDcnIxTr1mI?utm_source=generator&theme=0&si=36dc8a0329c24f57" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
     </section>
 
     <footer>
         <p>Feito por Larissa da Silva Anastácio com ❤️ especialmente para você.</p>
     </footer>
+
+    <!-- MODAL PARA AMPLIAR FOTOS -->
+    <div id="mediaModal" class="modal" onclick="closeModal()">
+        <span class="close-modal">&times;</span>
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <img id="modalImage" src="" alt="Memória ampliada">
+            <p id="modalCaption"></p>
+        </div>
+    </div>
 
     <script src="script.js"></script>
 </body>
