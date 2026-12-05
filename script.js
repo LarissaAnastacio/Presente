@@ -21,7 +21,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (video) {
         video.addEventListener('error', () => {
             aviso.style.display = 'block';
-            aviso.textContent = 'Não foi possível carregar Retrospectiva.mp4. Verifique se o arquivo está na mesma pasta do index.html e no formato MP4 (H.264).';
+            aviso.textContent = 'Não foi possível carregar Retrospectiva.mp4. Verifique o caminho do arquivo e se está no formato MP4 (H.264).';
         }, true);
 
         video.addEventListener('loadedmetadata', () => {
