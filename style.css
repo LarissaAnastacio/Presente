@@ -152,12 +152,22 @@ h2 {
     width: 100%;
     max-width: 360px;
     height: 620px;
-    object-fit: contain;
-    background-color: #000000;
+    object-fit: cover;
+    background-color: #141013;
     border-radius: 16px;
     margin: 15px auto;
     display: block;
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.video-warning {
+    background-color: #fff0f3;
+    color: #b02a4a;
+    border: 1px solid #f5c2cd;
+    padding: 10px 14px;
+    border-radius: 10px;
+    font-size: 0.85rem;
+    margin-bottom: 10px;
 }
 
 .date-badge {
