@@ -44,14 +44,16 @@
                 </div>
             </div>
 
-            <!-- Vídeo abaixo das fotos -->
+            <!-- Vídeo abaixo das fotos (Compatível com Chrome, Edge e Safari) -->
             <div class="timeline-item">
                 <div class="timeline-content card-media video-card">
                     <span class="date-badge">Nossa História em Vídeo 🎬</span>
-                    <video controls playsinline preload="metadata">
+                    <video id="videoRetrospectiva" controls playsinline webkit-playsinline preload="auto" poster="img/risadas.jpeg">
                         <source src="Retrospectiva.mp4" type="video/mp4">
+                        <source src="retrospectiva.mp4" type="video/mp4">
                         Seu navegador não suporta a reprodução de vídeos.
                     </video>
+                    <p id="videoAviso" class="video-warning" style="display: none;"></p>
                     <h3>Nossos melhores momentos em movimento ❤️</h3>
                     <p>Dos rolês, cinema e risadas até os momentos mais leves e especiais — cada segundo ao seu lado vale ouro.</p>
                 </div>
