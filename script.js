@@ -21,13 +21,13 @@ document.addEventListener('DOMContentLoaded', () => {
     if (video) {
         video.addEventListener('error', () => {
             aviso.style.display = 'block';
-            aviso.textContent = 'Não foi possível carregar Retrospectiva.mp4. Verifique o caminho do arquivo e se está no formato MP4 (H.264).';
+            aviso.textContent = 'Não foi possível carregar Retrospectiva.mp4. Verifique o caminho do arquivo.';
         }, true);
 
         video.addEventListener('loadedmetadata', () => {
             if (video.videoWidth === 0) {
                 aviso.style.display = 'block';
-                aviso.textContent = 'O navegador reproduziu apenas o áudio porque o vídeo está em HEVC (H.265). Converta o arquivo para MP4 (H.264) para funcionar no Chrome, Edge e Safari.';
+                aviso.textContent = 'O navegador reproduziu apenas o áudio porque o vídeo está em HEVC (H.265). Converta para MP4 (H.264).';
             }
         });
     }
