@@ -1,14 +1,19 @@
 :root {
-    /* Paleta rosa e roxo foscos/suaves (conforto visual para enxaqueca) */
-    --bg-color: #f4edf3;
-    --bg-section-alt: #ece1ec;
-    --card-bg: #faf6fa;
-    --primary: #9c5b88;       /* Rosa malva fechado */
-    --secondary: #765285;     /* Roxo lavanda profundo */
-    --badge-bg: #eadbe8;
-    --border-soft: #dfd0de;
-    --text-dark: #433245;     /* Ameixa escuro (menos cansativo que preto puro) */
-    --text-muted: #6b586d;
+    /* Paleta enviada aplicada de forma suave e equilibrada */
+    --peach: #F6C992;
+    --coral-rose: #F46B7A;
+    --dark-teal: #30525C;
+    --sky-blue: #ACC0D3;
+    --mauve-pink: #D396A6;
+    --teal: #09A1A1;
+    --steel-blue: #5484A4;
+
+    /* Superfícies suaves derivadas da paleta */
+    --bg-main: #f4f7f9;
+    --bg-alt: #e8eef3;
+    --card-bg: rgba(255, 255, 255, 0.94);
+    --text-dark: #30525C;
+    --text-muted: #4b6c77;
 }
 
 * {
@@ -20,20 +25,20 @@
 
 body {
     font-family: 'Poppins', sans-serif;
-    background-color: var(--bg-color);
+    background-color: var(--bg-main);
     color: var(--text-dark);
     line-height: 1.6;
     position: relative;
     overflow-x: hidden;
 }
 
-/* GARANTE QUE O CONTEÚDO FIQUE ACIMA DOS DESENHOS DE FUNDO */
+/* GARANTE QUE O CONTEÚDO E MÍDIAS FIQUEM ACIMA DOS ANIMAIS */
 header, section, footer {
     position: relative;
     z-index: 2;
 }
 
-/* DECORAÇÃO SUTIL DE TARTARUGAS E CACHORRINHOS */
+/* DECORAÇÃO DE FUNDO: TODOS EM PÉ (SEM ROTAÇÃO) E TRANSLÚCIDOS */
 .bg-doodles {
     position: fixed;
     inset: 0;
@@ -44,52 +49,52 @@ header, section, footer {
 
 .doodle {
     position: absolute;
-    width: 95px;
-    height: 95px;
-    color: var(--secondary);
-    opacity: 0.11; /* Bem discreto para não atacar enxaqueca */
+    width: 92px;
+    height: 92px;
+    opacity: 0.13; /* Translúcido para não atrapalhar cores, fotos ou vídeo */
+    transform: none; /* Mantém 100% em pé */
 }
 
-.d-1 { top: 6%; left: 4%; transform: rotate(-12deg); }
-.d-2 { top: 10%; right: 5%; transform: rotate(10deg); }
-.d-3 { top: 44%; left: 3%; transform: rotate(8deg); }
-.d-4 { top: 50%; right: 4%; transform: rotate(-15deg); }
-.d-5 { bottom: 8%; left: 5%; transform: rotate(14deg); }
-.d-6 { bottom: 6%; right: 4%; transform: rotate(-8deg); }
+.d-1 { top: 6%; left: 3%; }
+.d-2 { top: 8%; right: 4%; }
+.d-3 { top: 44%; left: 3%; }
+.d-4 { top: 46%; right: 3%; }
+.d-5 { bottom: 7%; left: 4%; }
+.d-6 { bottom: 6%; right: 4%; }
 
 h1, h2 {
     font-family: 'Sacramento', cursive;
-    color: var(--secondary);
+    color: var(--dark-teal);
     font-weight: 400;
 }
 
 h1 {
-    font-size: 3.6rem;
+    font-size: 3.7rem;
     line-height: 1.1;
 }
 
 h2 {
-    font-size: 2.9rem;
+    font-size: 3rem;
     text-align: center;
     margin-bottom: 6px;
 }
 
-/* HERO COMPACTO */
+/* HERO COM AS CORES DA PALETA */
 .hero {
-    min-height: 58vh;
+    min-height: 56vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     text-align: center;
     padding: 2.5rem 1.5rem;
-    background: linear-gradient(135deg, #efe2ed 0%, #e5d9ee 100%);
-    border-bottom: 1px solid var(--border-soft);
+    background: linear-gradient(135deg, rgba(246, 201, 146, 0.42) 0%, rgba(211, 150, 166, 0.35) 50%, rgba(172, 192, 211, 0.45) 100%);
+    border-bottom: 2px solid rgba(172, 192, 211, 0.5);
 }
 
 .subtitle {
     font-size: 1.05rem;
-    color: var(--text-muted);
+    color: var(--dark-teal);
     max-width: 480px;
     margin: 0.7rem 0 1.4rem;
 }
@@ -102,28 +107,33 @@ h2 {
 }
 
 .btn {
-    background: linear-gradient(135deg, var(--primary), var(--secondary));
-    color: #faf6fa;
+    background-color: var(--teal);
+    color: #ffffff;
     padding: 10px 24px;
     border-radius: 50px;
     text-decoration: none;
     font-size: 0.95rem;
     font-weight: 600;
-    transition: transform 0.25s, opacity 0.25s;
+    transition: transform 0.25s, background-color 0.25s;
 }
 
 .btn:hover {
+    background-color: var(--steel-blue);
     transform: translateY(-2px);
-    opacity: 0.92;
 }
 
 .btn-outline {
-    background: transparent;
-    color: var(--secondary);
-    border: 2px solid var(--secondary);
+    background-color: rgba(255, 255, 255, 0.7);
+    color: var(--dark-teal);
+    border: 2px solid var(--steel-blue);
 }
 
-/* RETROSPECTIVA CENTRALIZADA E MAIS COMPACTA */
+.btn-outline:hover {
+    background-color: var(--steel-blue);
+    color: #ffffff;
+}
+
+/* RETROSPECTIVA CENTRALIZADA */
 .timeline-section {
     padding: 2.5rem 1.2rem;
     max-width: 680px;
@@ -155,10 +165,10 @@ h2 {
     width: 100%;
     max-width: 540px;
     background: var(--card-bg);
-    padding: 1.3rem 1.5rem;
+    padding: 1.4rem 1.5rem;
     border-radius: 20px;
-    box-shadow: 0 6px 20px rgba(118, 82, 133, 0.06);
-    border: 1px solid var(--border-soft);
+    box-shadow: 0 8px 24px rgba(48, 82, 92, 0.08);
+    border: 1px solid var(--sky-blue);
     text-align: center;
     display: flex;
     flex-direction: column;
@@ -172,7 +182,7 @@ h2 {
     height: auto;
     max-height: 460px;
     object-fit: contain;
-    background-color: #efe5ee;
+    background-color: rgba(172, 192, 211, 0.2);
     border-radius: 12px;
     margin: 10px auto;
     cursor: pointer;
@@ -185,17 +195,17 @@ h2 {
     max-width: 340px;
     height: 580px;
     object-fit: cover;
-    background-color: #261e27;
+    background-color: var(--dark-teal);
     border-radius: 14px;
     margin: 10px auto;
     display: block;
-    box-shadow: 0 6px 18px rgba(67, 50, 69, 0.12);
+    box-shadow: 0 6px 18px rgba(48, 82, 92, 0.16);
 }
 
 .video-warning {
-    background-color: #f3dfe9;
-    color: #7d3659;
-    border: 1px solid #dfc0d0;
+    background-color: rgba(246, 201, 146, 0.35);
+    color: var(--dark-teal);
+    border: 1px solid var(--peach);
     padding: 8px 12px;
     border-radius: 8px;
     font-size: 0.85rem;
@@ -204,17 +214,22 @@ h2 {
 
 .date-badge {
     display: inline-block;
-    background: var(--badge-bg);
-    color: var(--secondary);
+    background-color: rgba(211, 150, 166, 0.32);
+    color: var(--dark-teal);
     font-size: 0.8rem;
     font-weight: 600;
-    padding: 4px 12px;
+    padding: 4px 14px;
     border-radius: 20px;
+}
+
+.badge-teal {
+    background-color: rgba(9, 161, 161, 0.18);
+    color: var(--dark-teal);
 }
 
 .timeline-content h3 {
     font-size: 1.15rem;
-    color: var(--primary);
+    color: var(--steel-blue);
     margin: 4px 0;
 }
 
@@ -223,12 +238,12 @@ h2 {
     font-size: 0.92rem;
 }
 
-/* MURAL DE MENSAGENS COMPACTO */
+/* MURAL DE MENSAGENS COM AS CORES DA PALETA */
 .notes-section {
     padding: 2.5rem 1.2rem;
-    background-color: var(--bg-section-alt);
-    border-top: 1px solid var(--border-soft);
-    border-bottom: 1px solid var(--border-soft);
+    background-color: rgba(172, 192, 211, 0.28);
+    border-top: 1px solid var(--sky-blue);
+    border-bottom: 1px solid var(--sky-blue);
 }
 
 .notes-grid {
@@ -244,9 +259,12 @@ h2 {
     padding: 1.3rem 1.2rem;
     border-radius: 16px;
     text-align: center;
-    border: 1px solid var(--border-soft);
-    box-shadow: 0 4px 14px rgba(118, 82, 133, 0.04);
+    box-shadow: 0 4px 14px rgba(48, 82, 92, 0.06);
 }
+
+.note-peach { border-top: 4px solid var(--peach); }
+.note-blue { border-top: 4px solid var(--teal); }
+.note-rose { border-top: 4px solid var(--mauve-pink); }
 
 .note-icon {
     font-size: 1.6rem;
@@ -256,10 +274,10 @@ h2 {
 
 .note-card p {
     font-size: 0.92rem;
-    color: var(--text-dark);
+    color: var(--dark-teal);
 }
 
-/* CARTA PRINCIPAL COMPACTA */
+/* CARTA PRINCIPAL */
 .message-section {
     padding: 2.5rem 1.2rem;
     max-width: 740px;
@@ -270,8 +288,8 @@ h2 {
     background: var(--card-bg);
     padding: 2rem 1.8rem;
     border-radius: 20px;
-    box-shadow: 0 8px 24px rgba(118, 82, 133, 0.06);
-    border: 1px solid var(--border-soft);
+    box-shadow: 0 8px 24px rgba(48, 82, 92, 0.07);
+    border: 1px solid var(--mauve-pink);
 }
 
 .message-box p {
@@ -281,10 +299,10 @@ h2 {
 
 .message-box p.letter-sign {
     margin-bottom: 0;
-    color: var(--secondary);
+    color: var(--steel-blue);
 }
 
-/* SPOTIFY COMPACTO */
+/* SPOTIFY */
 .spotify-section {
     padding: 2rem 1.2rem 3rem;
     max-width: 740px;
@@ -304,7 +322,7 @@ h2 {
     position: fixed;
     z-index: 1000;
     inset: 0;
-    background: rgba(34, 24, 36, 0.88);
+    background: rgba(48, 82, 92, 0.9);
     justify-content: center;
     align-items: center;
     padding: 20px;
@@ -313,7 +331,7 @@ h2 {
 .modal-content {
     max-width: 620px;
     text-align: center;
-    color: #f4edf3;
+    color: #ffffff;
 }
 
 .modal-content img {
@@ -327,7 +345,7 @@ h2 {
     position: absolute;
     top: 16px;
     right: 26px;
-    color: #f4edf3;
+    color: #ffffff;
     font-size: 2.2rem;
     cursor: pointer;
 }
@@ -335,17 +353,16 @@ h2 {
 footer {
     text-align: center;
     padding: 1.4rem;
-    background: var(--bg-section-alt);
-    color: var(--text-muted);
+    background-color: var(--dark-teal);
+    color: #ffffff;
     font-size: 0.88rem;
-    border-top: 1px solid var(--border-soft);
 }
 
 @media (max-width: 600px) {
     h1 { font-size: 2.8rem; }
     h2 { font-size: 2.4rem; }
     .message-box { padding: 1.5rem 1.2rem; }
-    .doodle { width: 65px; height: 65px; opacity: 0.09; }
+    .doodle { width: 62px; height: 62px; opacity: 0.11; }
     .video-card video {
         max-width: 100%;
         height: 490px;
