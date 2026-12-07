@@ -429,6 +429,15 @@ footer {
     .d-11, .d-12 { display: none; }
     .dual-photo-grid {
         grid-template-columns: 1fr;
+<<<<<<< HEAD
+    }
+    .dual-photo-grid img {
+        height: 360px;
+    }
+    .video-frame-outer {
+        max-width: 100%;
+=======
+>>>>>>> 80368c8fad645b5b28779c63f7ca26c157a51d2a
     }
     .dual-photo-grid img {
         height: 360px;
