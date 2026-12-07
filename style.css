@@ -35,7 +35,7 @@ header, section, footer {
     z-index: 2;
 }
 
-/* DECORAÇÃO DE FUNDO: TODOS EM PÉ E TRANSLÚCIDOS */
+/* DECORAÇÃO DE FUNDO: 12 TARTARUGAS E CACHORRINHOS EM PÉ E TRANSLÚCIDOS */
 .bg-doodles {
     position: fixed;
     inset: 0;
@@ -46,18 +46,24 @@ header, section, footer {
 
 .doodle {
     position: absolute;
-    width: 92px;
-    height: 92px;
+    width: 82px;
+    height: 82px;
     opacity: 0.13;
     transform: none;
 }
 
-.d-1 { top: 6%; left: 3%; }
-.d-2 { top: 8%; right: 4%; }
-.d-3 { top: 44%; left: 3%; }
-.d-4 { top: 46%; right: 3%; }
-.d-5 { bottom: 7%; left: 4%; }
-.d-6 { bottom: 6%; right: 4%; }
+.d-1  { top: 4%; left: 2%; }
+.d-2  { top: 5%; right: 3%; }
+.d-3  { top: 22%; left: 10%; }
+.d-4  { top: 24%; right: 11%; }
+.d-5  { top: 44%; left: 2%; }
+.d-6  { top: 46%; right: 3%; }
+.d-7  { top: 66%; left: 9%; }
+.d-8  { top: 68%; right: 10%; }
+.d-9  { bottom: 5%; left: 3%; }
+.d-10 { bottom: 4%; right: 3%; }
+.d-11 { top: 12%; left: 24%; width: 68px; height: 68px; opacity: 0.10; }
+.d-12 { bottom: 14%; right: 23%; width: 68px; height: 68px; opacity: 0.10; }
 
 h1, h2 {
     font-family: 'Sacramento', cursive;
@@ -212,17 +218,34 @@ h2 {
     transform: scale(1.02);
 }
 
-/* VÍDEO CENTRALIZADO */
-.video-card video {
+/* MOLDURA DO VÍDEO (ESTILO DEGRADÊ COM LINHA DUPLA BRANCA, SEM BORDAS PRETAS) */
+.video-frame-outer {
     width: 100%;
     max-width: 340px;
-    height: 580px;
+    margin: 14px auto;
+    padding: 12px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #c644fc 0%, #5856d6 50%, #0040ff 100%);
+    box-shadow: 0 10px 26px rgba(88, 86, 214, 0.28);
+}
+
+.video-frame-inner {
+    padding: 3px;
+    border: 2px solid #ffffff;
+    border-radius: 10px;
+    background: transparent;
+}
+
+.video-card video {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 9 / 16;
     object-fit: cover;
-    background-color: var(--dark-teal);
-    border-radius: 14px;
-    margin: 10px auto;
+    background-color: transparent;
+    border: 2px solid #ffffff;
+    border-radius: 6px;
+    margin: 0;
     display: block;
-    box-shadow: 0 6px 18px rgba(48, 82, 92, 0.16);
 }
 
 .video-warning {
@@ -300,7 +323,7 @@ h2 {
     color: var(--dark-teal);
 }
 
-/* NOVA SEÇÃO: NOSSA CONEXÃO */
+/* SEÇÃO: NOSSA CONEXÃO */
 .connection-section {
     padding: 2.5rem 1.2rem 0.5rem;
     max-width: 740px;
@@ -402,15 +425,15 @@ footer {
     h1 { font-size: 2.8rem; }
     h2 { font-size: 2.4rem; }
     .message-box { padding: 1.5rem 1.2rem; }
-    .doodle { width: 62px; height: 62px; opacity: 0.11; }
+    .doodle { width: 54px; height: 54px; opacity: 0.11; }
+    .d-11, .d-12 { display: none; }
     .dual-photo-grid {
         grid-template-columns: 1fr;
     }
     .dual-photo-grid img {
         height: 360px;
     }
-    .video-card video {
+    .video-frame-outer {
         max-width: 100%;
-        height: 490px;
     }
 }
