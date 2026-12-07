@@ -9,7 +9,7 @@
 </head>
 <body>
 
-    <!-- DECORAÇÃO DE FUNDO: MAIS TARTARUGAS E CACHORRINHOS EM PÉ E TRANSLÚCIDOS -->
+    <!-- DECORAÇÃO DE FUNDO: TARTARUGAS E CACHORRINHOS EM PÉ E TRANSLÚCIDOS -->
     <div class="bg-doodles" aria-hidden="true">
         <!-- Tartaruga 1 (Topo Esquerda) -->
         <svg class="doodle d-1" viewBox="0 0 120 120">
@@ -203,7 +203,7 @@
         </div>
     </header>
 
-    <!-- SEÇÃO: RETROSPECTIVA (FOTOS + VÍDEO CENTRALIZADOS) -->
+    <!-- SEÇÃO: RETROSPECTIVA (FOTOS + VÍDEO COM MOLDURA DECORATIVA) -->
     <section id="retrospectiva" class="timeline-section">
         <h2>Nossa Retrospectiva ✨</h2>
         <p class="section-desc">Alguns dos capítulos mais bonitos que construímos juntas.</p>
@@ -232,15 +232,21 @@
                 </div>
             </div>
 
-            <!-- Vídeo abaixo das fotos -->
+            <!-- Vídeo abaixo das fotos com moldura estilizada e sem bordas pretas -->
             <div class="timeline-item">
                 <div class="timeline-content card-media video-card">
                     <span class="date-badge badge-teal">Nossa História em Vídeo 🎬</span>
-                    <video id="videoRetrospectiva" controls playsinline webkit-playsinline preload="auto" poster="img/Cinema.jpeg">
-                        <source src="img/Retrospectiva/Retrospectiva.mp4" type="video/mp4">
-                        <source src="Retrospectiva.mp4" type="video/mp4">
-                        Seu navegador não suporta a reprodução de vídeos.
-                    </video>
+                    
+                    <div class="video-frame-outer">
+                        <div class="video-frame-inner">
+                            <video id="videoRetrospectiva" controls playsinline webkit-playsinline preload="auto" poster="img/Cinema.jpeg">
+                                <source src="img/Retrospectiva/Retrospectiva.mp4" type="video/mp4">
+                                <source src="Retrospectiva.mp4" type="video/mp4">
+                                Seu navegador não suporta a reprodução de vídeos.
+                            </video>
+                        </div>
+                    </div>
+
                     <p id="videoAviso" class="video-warning" style="display: none;"></p>
                     <h3>Nossos melhores momentos em movimento ❤️</h3>
                     <p>Dos rolês, cinema e risadas até os momentos mais leves e especiais — cada segundo ao seu lado vale ouro.</p>
@@ -268,7 +274,7 @@
         </div>
     </section>
 
-    <!-- SEÇÃO: NOSSA CONEXÃO (COM O SEU TEXTO REVISADO) -->
+    <!-- SEÇÃO: NOSSA CONEXÃO -->
     <section id="conexao" class="connection-section">
         <div class="message-box connection-box">
             <span class="date-badge badge-teal">17/03/2026 💫</span>
@@ -292,7 +298,7 @@
         </div>
     </section>
 
-    <!-- TRILHA SONORA (DESTINO DO BOTÃO "NOSSA PLAYLIST") -->
+    <!-- TRILHA SONORA -->
     <section id="playlist" class="spotify-section">
         <h2>A nossa trilha sonora 🎶</h2>
         <div class="spotify-grid">
